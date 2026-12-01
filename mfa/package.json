@@ -1,0 +1,9 @@
+{
+  "name": "mfa",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "qrcode": "^1.5.4",
+    "speakeasy": "^2.0.0"
+  }
+}
